@@ -43,3 +43,9 @@ prd.md
 prompt.txt
 requirements.txt
 tasks.md
+
+# Local agent / IDE tooling
+.vscode/
+AGENTS.md
+.antigravitycli/
+PQ_Repo_Audit_Report_Generated.md
